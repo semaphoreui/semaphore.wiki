@@ -14,7 +14,7 @@ docker run -d --name=mysql -p 127.0.0.1:3306:3306 mysql
 
 # Install instructions
 
-1. Download relevant binary from Releases page
+1. Download relevant binary from [Releases](https://github.com/ansible-semaphore/semaphore/releases) page
 2. Run `./semaphore_platform_arch -setup`
 3. Continue setup (see below for more detail)
 
