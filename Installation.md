@@ -1,9 +1,16 @@
-## Dependencies
+# Dependencies
 
 - `redis`
 - `mysql/mariadb`
 - `ansible` in `$PATH`
 - `git` in `$PATH`
+
+## Dependency installation with Docker
+
+```
+docker run -d --name=redisio -p 127.0.0.1:6379:6379 redis
+docker run -d --name=mysql -p 127.0.0.1:3306:3306 mysql
+```
 
 # Install instructions
 
