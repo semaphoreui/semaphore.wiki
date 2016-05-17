@@ -1,6 +1,6 @@
 # Dependencies
 
-- `mysql/mariadb`
+- `MySQL/MariaDB` (MySQL >= 5.6.4/MariaDB >= 5.3)
 - `ansible` in `$PATH`
 - `git` in `$PATH`
 
@@ -12,8 +12,8 @@ docker run -d --name=mysql -p 127.0.0.1:3306:3306 mysql
 
 # Install instructions
 
-1. Download relevant binary from [Releases](https://github.com/ansible-semaphore/semaphore/releases) page
-2. Run `./semaphore_platform_arch -setup`
+1. Download binary for your OS from [Releases](https://github.com/ansible-semaphore/semaphore/releases) page
+2. Run `./semaphore_* -setup`
 3. Continue setup (see below for more detail)
 
 ## Setup
