@@ -1,6 +1,6 @@
 # Dependencies
 
-- `MySQL/MariaDB` (MySQL >= 5.6.4/MariaDB >= 5.3)
+- `MySQL >= 5.6.4/MariaDB >= 5.3`
 - `ansible` in `$PATH`
 - `git` in `$PATH`
 
