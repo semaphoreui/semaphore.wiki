@@ -16,8 +16,7 @@ Please open an issue, tell us you database version & configuration.
 
 ---
 
-Upgrades failing
-----------------
+### Upgrades failing
 
 You might see a message like this:
 
