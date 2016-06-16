@@ -32,7 +32,8 @@ The `PORT` environment variable can be used to change the port on which semaphor
 
 # HTTPs and security
 
-Semaphore uses `http` and you have two options:
+Semaphore uses `http` and you have a few options to secure your installation:
+
 - use semaphore in a VPN or in your office
 - set up a reverse proxy like nginx or Caddy with HTTPs
 - use http with cloudflare
