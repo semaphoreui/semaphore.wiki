@@ -29,3 +29,11 @@ All parameters are required, setup will ask you if they are correct and if so, w
 # Running
 
 The `PORT` environment variable can be used to change the port on which semaphore listens. Defaults to 3000.
+
+# HTTPs and security
+
+Semaphore uses `http` and you have two options:
+- use semaphore in a VPN or in your office
+- set up a reverse proxy like nginx or Caddy with HTTPs
+- use http with cloudflare
+- use plain http. (NOT ADVISED, unless you do not care about the contents being exposed)
