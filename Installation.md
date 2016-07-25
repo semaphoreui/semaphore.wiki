@@ -2,7 +2,7 @@
 
 - `MySQL >= 5.6.4/MariaDB >= 5.3`
 - `ansible` in `$PATH`
-- `git` in `$PATH`
+- `git` >= 2.x in `$PATH`
 
 ## Dependency installation with Docker
 
