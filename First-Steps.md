@@ -7,7 +7,7 @@ for simplicity we assume, that you use the same SSH-key to checkout from git and
 so either put a https proxy in front, or do this over a trusted network
 
 
-## prequisites:
+## prerequisites:
 * basic understanding of git, ssh, ssh-key-pairs and ansible
 * installed semaphore & logged into it's webinterface
 * you have created a new ssh-key-pair for ansible
