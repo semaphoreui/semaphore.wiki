@@ -29,7 +29,11 @@
 ## Ansible Task Templates:
 ![tasktemplate](https://user-images.githubusercontent.com/29892975/27851754-c9e2b16a-6179-11e7-9d1b-3a880f019fc5.PNG)
 
-## Task Run:
+## Task Run from Task template:
+![taskruninputformfromtasktemplate](https://user-images.githubusercontent.com/29892975/27852273-30ca840a-617c-11e7-9b14-0829d0a7cb83.PNG)
+
+## Output of above Task execution:
+![actualtaskrunoutput](https://user-images.githubusercontent.com/29892975/27852274-30cb8832-617c-11e7-83bb-d50967cad24b.PNG)
 
 ## Task Status log after clicking any of the already ran Task from Main Project Dashboard:
 ![taskstatus](https://user-images.githubusercontent.com/29892975/27851753-c9cc71ac-6179-11e7-89c0-36d34c063e71.PNG)
