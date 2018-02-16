@@ -38,3 +38,6 @@ Semaphore uses `http` and you have a few options to secure your installation:
 - set up a reverse proxy like nginx or Caddy with HTTPs. See [nginx example config](https://github.com/ansible-semaphore/semaphore/blob/master/scripts/proxy/nginx.conf)
 - use http with cloudflare
 - use plain http. (NOT ADVISED, unless you do not care about the contents being exposed)
+
+# Ansible
+Alternatively some third party ansible roles are available on [ansible galaxy](https://galaxy.ansible.com/list#/roles?page=1&page_size=10&autocomplete=semaphore) to set up Semaphore. However these are not supported directly by us, so please address questions about them directly to the authors
