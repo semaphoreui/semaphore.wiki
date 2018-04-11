@@ -9,15 +9,15 @@ More documentation about Semaphore API here - https://ansible-semaphore.github.i
 ## calling the api from the commandline with curl
     # login to the semaphore (password should be escaped, "slashy\\pass" instead of "slashy\pass" e.g.)
     curl --cookie-jar /tmp/semaphore-cookie -X POST --header 'Content-Type: application/json' --header 'Accept: application/json'  -d '{"auth": "semaphore_user","password": "semaphore_password"}' https://ansible.yourdomain.com/api/auth/login -v
-    #204 Responce code should be returned
+    #204 Response code should be returned
 
     # get user tokens
     curl -b /tmp/semaphore-cookie https://ansible.yourdomain.com/api/user/tokens -v
-    # If user have no tokens, empty array will be returned
+    # If user has no tokens, empty array will be returned
 
     #generate a new token if user had no one
     curl -b /tmp/semaphore-cookie -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' https://ansible.yourdomain.com/api/user/tokens -v
-    #201 Responce code should be returned
+    #201 Response code should be returned
 
     # get user tokens again
     curl -b /tmp/semaphore-cookie https://ansible.yourdomain.com/api/user/tokens -v
