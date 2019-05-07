@@ -44,4 +44,6 @@ you most likely run into some troubles. enable debug and try to do stuff manuall
 ---> look at the code of semaphore. it very clear readable go, and not a big codebase, so its easy to find stuff
 
 ### you can ssh to the git repo, but git clone fails with 'permission denied'
+As `semaphore` rely on `GIT_SSH_COMMAND` environment variable, which was introduced in git 2.3.0,
+
 ---> update git to a more recent version!
