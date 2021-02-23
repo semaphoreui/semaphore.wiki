@@ -1,0 +1,1 @@
+You can specify custom web root URL during setup Semaphore or via config file.
