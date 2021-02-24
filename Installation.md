@@ -12,11 +12,12 @@ docker run -d --name=mysql -p 127.0.0.1:3306:3306 -e MYSQL_ROOT_PASSWORD=my-secr
 
 # Install instructions
 
-1. Download installer for your OS from [Releases](https://github.com/ansible-semaphore/semaphore/releases) page
-2. Install Ansible Semaphore
+1. Copy download link for your OS from [Releases](https://github.com/ansible-semaphore/semaphore/releases) page
+2. (linux) `curl -L <link> > /usr/bin/semaphore`
 3. Run `semaphore -setup`
 4. Continue setup (see below for more detail)
 
+Saving semaphore to `/usr/bin` will make it easier to upgrade. Semaphore looks inside `$PATH` for itself (`semaphore`). If it cannot find itself it won't be able to upgrade and you'll need to do it manually.
 
 ## Setup
 
