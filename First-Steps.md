@@ -39,6 +39,21 @@ good luck.
 you most likely run into some troubles. enable debug and try to do stuff manually to see whats happening.
 
 
+## how to install collections and roles
+* Collections and roles are installed with a requirements file. [Ansible Galaxy Documentation](https://docs.ansible.com/ansible/latest/galaxy/user_guide.html#install-multiple-collections-with-a-requirements-file)
+* Semaphore is looking into the roles folder of the project root. Place your requirements file there: 
+`./roles/requirements.yml`
+* If you want to install collections and roles only for this Project use the `roles_path` and `collections_paths` variable in you ansible.cfg config. 
+```
+[defaults]
+# Installs collections into [current dir]/ansible_collections/namespace/collection_name
+collections_paths = ./
+
+# Installs roles into [current dir]/roles/namespace.rolename
+roles_path = ./roles
+```
+
+
 ## Troubleshooting
 ### some thing goes wrong, it's unclear what semaphore is doing
 ---> look at the code of semaphore. it very clear readable go, and not a big codebase, so its easy to find stuff
