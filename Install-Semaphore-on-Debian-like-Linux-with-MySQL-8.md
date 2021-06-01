@@ -12,7 +12,7 @@ $ sudo apt-get install wget gnupg git curl
 
 ### Install the MySQL database service if not already installed
 ```
-$ suo apt-get install mysql-server mysql-client
+$ sudo apt-get install mysql-server mysql-client
 $ mysql -u root -p
 mysql> CREATE DATABASE semaphore CHARACTER SET utf8 collate utf8_bin;
 ```
