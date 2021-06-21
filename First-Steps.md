@@ -21,13 +21,14 @@ so either put a https proxy in front, or do this over a trusted network
 * go to 'Playbook Repositories', create a repository, choose your just created SSH Key, and enter the repository url/address
 (if you enter a https-git-url, which asks for a password if you do it on the command line, it won't work with semaphore)
 * go to 'Inventory', create a inventory, select your ssh key, type static
-* then edit inventory content, and enter your test-target-server 
+* then edit inventory content, and enter your test-target-server
+* create an empty environment `{ }` named 'production'  
 * go to 'Task Templates', create a new template, give it any alias, and now you combine all the parts you just created:   
   - Playbook Name  --> filename of your playbook within your git-repo
   - SSH Key --> your just created ssh-key
   - Inventory --> your just create inventory
   - Playbook Repository --> your just created repository
-  - Environment --> can be left blank 
+  - Environment --> your just created environment
   - Extra CLI Arguments  --> can be left blank
   - Override semaphore arguments --> can be left unchecked
 * finally press run, (you can enable debug later to get much more output) and run!
