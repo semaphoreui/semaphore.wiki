@@ -17,8 +17,6 @@ docker run -d --name=mysql -p 127.0.0.1:3306:3306 -e MYSQL_ROOT_PASSWORD=my-secr
 3. Run `semaphore -setup`
 4. Continue setup (see below for more detail)
 
-Saving semaphore to `/usr/bin` will make it easier to upgrade. Semaphore looks inside `$PATH` for itself (`semaphore`). If it cannot find itself it won't be able to upgrade and you'll need to do it manually.
-
 ## Setup
 
 - Mysql credentials, format for host is: `ip:port` (defaults to `127.0.0.1:3306`)
