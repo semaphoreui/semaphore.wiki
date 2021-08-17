@@ -1,4 +1,4 @@
-You can install via snap by command:
+You can install Semaphore via snap by command:
 
 `
 sudo snap install semaphore
