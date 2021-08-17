@@ -1,3 +1,11 @@
+You can install via snap by command:
+
+`
+sudo snap install semaphore
+`
+
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/semaphore)
+
 # Dependencies
 
 - `MySQL >= 5.6.4/MariaDB >= 5.3` (OPTIONAL!!!)
