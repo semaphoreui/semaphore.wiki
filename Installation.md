@@ -42,7 +42,6 @@ Semaphore uses `http` and you have a few options to secure your installation:
 
 - use semaphore in a VPN or in your office
 - set up a reverse proxy like nginx or Caddy with HTTPs. See [nginx example config](https://github.com/ansible-semaphore/semaphore/blob/develop/deployment/docker/prod/proxy/nginx.conf)
-- use http with cloudflare
 - use plain http. (NOT ADVISED, unless you do not care about the contents being exposed)
 
 # Ansible
