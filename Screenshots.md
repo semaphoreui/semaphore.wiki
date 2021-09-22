@@ -1,4 +1,4 @@
-# Below are some sceenshots from installed Semaphore application
+# Below are some screenshots from installed Semaphore application
 ---
 
 ## Main Dashboard after logging in:
